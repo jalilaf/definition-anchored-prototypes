@@ -1,0 +1,6 @@
+data/
+*.xlsx
+*.csv
+llm/llm_input.json
+llm/venv/
+__pycache__/
