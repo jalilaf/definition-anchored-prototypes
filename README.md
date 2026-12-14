@@ -21,7 +21,8 @@ p_k = λ_k · mean_k + (1 − λ_k) · d_k,    λ_k = n_k / (n_k + τ)
 | `src/run_emb.py` | Robustness check with spaCy word vectors (Section 5.6) |
 | `src/analyse.py`, `src/build_tables.py` | Statistical tests (corrected t-test, Friedman, Nemenyi, Wilcoxon-Holm) and result tables |
 | `llm/` | Local LLM baseline (Qwen2.5-1.5B-Instruct, Section 5.9, Appendix C.7) |
-| `figures/make_new_figures.py` | Figures 4.1 and 5.3 |
+| `figures/make_new_figures.py` | Figure 4.1 (experiment flow) |
+| `figures/make_fig_5_3.py` | Figure 5.3 (definition informativeness, ten datasets and 24 case-study codes) |
 | `definitions/` | Code definitions used for the case study and the ANES datasets |
 
 ## Data
